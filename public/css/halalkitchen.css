@@ -1,0 +1,120 @@
+/* HalalKitchen - black, white and green theme */
+:root {
+  --hk-green: #2E7D32;
+  --hk-green-dark: #1B5E20;
+  --hk-green-soft: #E8F5E9;
+  --hk-black: #111111;
+  --hk-grey: #f6f7f6;
+  --hk-border: #e3e6e3;
+  --bs-body-font-family: 'Inter', system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif;
+}
+
+body { font-family: var(--bs-body-font-family); background: #fff; color: var(--hk-black); display: flex; flex-direction: column; min-height: 100vh; }
+main { flex: 1; }
+a { color: var(--hk-green); }
+a:hover { color: var(--hk-green-dark); }
+
+/* ---------- navbar ---------- */
+.hk-navbar { background: var(--hk-black); }
+.hk-navbar .navbar-brand { font-weight: 700; letter-spacing: .3px; }
+.hk-navbar .navbar-brand span { color: #66bb6a; }
+.hk-navbar .nav-link { color: #d8d8d8; font-weight: 500; }
+.hk-navbar .nav-link:hover, .hk-navbar .nav-link.active { color: #fff; }
+.hk-navbar .nav-link.active { border-bottom: 2px solid var(--hk-green); }
+.hk-avatar { width: 28px; height: 28px; border-radius: 50%; object-fit: cover; margin-right: .4rem; }
+
+/* ---------- buttons ---------- */
+.btn-brand { background: var(--hk-green); border-color: var(--hk-green); color: #fff; font-weight: 500; }
+.btn-brand:hover, .btn-brand:focus { background: var(--hk-green-dark); border-color: var(--hk-green-dark); color: #fff; }
+.btn-outline-brand { color: var(--hk-green); border-color: var(--hk-green); font-weight: 500; }
+.btn-outline-brand:hover { background: var(--hk-green); color: #fff; }
+.btn-dark { background: var(--hk-black); }
+.form-control:focus, .form-select:focus, .form-check-input:focus { border-color: var(--hk-green); box-shadow: 0 0 0 .2rem rgba(46,125,50,.2); }
+.form-check-input:checked { background-color: var(--hk-green); border-color: var(--hk-green); }
+
+/* ---------- hero ---------- */
+.hero .carousel-item { height: 340px; }
+.hero-slide { height: 100%; display: flex; align-items: center; color: #fff; }
+.hero-slide.s1 { background: linear-gradient(120deg, #111 0%, #1B5E20 100%); }
+.hero-slide.s2 { background: linear-gradient(120deg, #1B5E20 0%, #2E7D32 60%, #43a047 100%); }
+.hero-slide.s3 { background: linear-gradient(120deg, #111 0%, #2b2b2b 55%, #2E7D32 100%); }
+.hero-slide h1 { font-weight: 700; font-size: clamp(1.7rem, 4vw, 2.8rem); }
+.hero-slide p { font-size: 1.1rem; opacity: .9; max-width: 560px; }
+.hero-slide .hero-icon { font-size: 7rem; opacity: .18; }
+.search-card { margin-top: -38px; position: relative; z-index: 5; border: 0; border-radius: 14px; box-shadow: 0 8px 24px rgba(0,0,0,.12); }
+
+/* ---------- sections ---------- */
+.section-title { font-weight: 700; margin-bottom: 1rem; }
+.section-title::after { content: ''; display: block; width: 42px; height: 4px; background: var(--hk-green); border-radius: 4px; margin-top: .35rem; }
+.chip { display: inline-block; padding: .45rem 1rem; border: 1px solid var(--hk-border); border-radius: 50px; color: var(--hk-black); text-decoration: none; background: #fff; font-weight: 500; transition: all .15s; }
+.chip:hover, .chip.active { background: var(--hk-green); border-color: var(--hk-green); color: #fff; }
+.chip small { opacity: .7; }
+.step-card { border: 1px solid var(--hk-border); border-radius: 14px; padding: 1.4rem; height: 100%; background: var(--hk-grey); }
+.step-card .step-icon { width: 48px; height: 48px; border-radius: 50%; background: var(--hk-black); color: #fff; display: inline-flex; align-items: center; justify-content: center; font-size: 1.3rem; margin-bottom: .8rem; }
+
+/* ---------- recipe cards ---------- */
+.recipe-card { border: 1px solid var(--hk-border); border-radius: 14px; overflow: hidden; transition: transform .15s ease, box-shadow .15s ease; }
+.recipe-card:hover { transform: translateY(-4px); box-shadow: 0 10px 24px rgba(0,0,0,.12) !important; }
+.recipe-card .card-img-top { height: 190px; object-fit: cover; background: var(--hk-grey); }
+.badge-cat { background: var(--hk-black); color: #fff; font-weight: 500; }
+.fav-btn { width: 36px; height: 36px; border-radius: 50%; border: 0; background: rgba(255,255,255,.92); color: #555; display: inline-flex; align-items: center; justify-content: center; text-decoration: none; transition: transform .15s; }
+.fav-btn:hover { transform: scale(1.12); color: #c62828; }
+.fav-btn.is-fav { color: #c62828; }
+.stars { color: var(--hk-green); white-space: nowrap; }
+.meta { font-size: .85rem; color: #666; }
+
+/* ---------- recipe detail ---------- */
+.detail-img { width: 100%; max-height: 420px; object-fit: cover; border-radius: 14px; background: var(--hk-grey); }
+.halal-badge { background: var(--hk-green-soft); color: var(--hk-green-dark); border: 1px solid #a5d6a7; font-weight: 600; }
+.info-card { border: 1px solid var(--hk-border); border-radius: 14px; height: 100%; }
+.info-card .card-header { background: var(--hk-black); color: #fff; border-radius: 14px 14px 0 0; font-weight: 600; }
+.step-list { counter-reset: step; list-style: none; padding-left: 0; }
+.step-list li { counter-increment: step; position: relative; padding-left: 2.6rem; margin-bottom: .9rem; }
+.step-list li::before { content: counter(step); position: absolute; left: 0; top: 0; width: 1.8rem; height: 1.8rem; border-radius: 50%; background: var(--hk-green); color: #fff; font-weight: 600; font-size: .85rem; display: flex; align-items: center; justify-content: center; }
+.review { border-bottom: 1px solid var(--hk-border); padding: 1rem 0; }
+.review:last-child { border-bottom: 0; }
+.review-avatar { width: 40px; height: 40px; border-radius: 50%; object-fit: cover; }
+
+/* star input (CSS only, click to rate) */
+.star-input { display: inline-flex; flex-direction: row-reverse; gap: .15rem; }
+.star-input input { position: absolute; opacity: 0; pointer-events: none; }
+.star-input label { font-size: 1.7rem; color: #cfd8cf; cursor: pointer; transition: color .1s; line-height: 1; }
+.star-input input:checked ~ label,
+.star-input label:hover,
+.star-input label:hover ~ label { color: var(--hk-green); }
+.star-input input:focus-visible + label { outline: 2px solid var(--hk-green); border-radius: 4px; }
+
+/* ---------- forms / tables ---------- */
+.form-card { border: 1px solid var(--hk-border); border-radius: 14px; }
+.img-preview { width: 100%; max-height: 220px; object-fit: cover; border-radius: 10px; border: 1px dashed #bbb; background: var(--hk-grey); }
+.table > :not(caption) > * > * { vertical-align: middle; }
+.table thead th { background: #eee; font-weight: 600; white-space: nowrap; }
+.status-pending { background: #fff3cd; color: #7a5b00; }
+.status-approved { background: var(--hk-green-soft); color: var(--hk-green-dark); }
+.status-rejected { background: #fde2e2; color: #9b1c1c; }
+
+/* ---------- admin ---------- */
+.admin-side .list-group-item { border: 0; border-radius: 10px !important; margin-bottom: .3rem; font-weight: 500; color: var(--hk-black); }
+.admin-side .list-group-item.active { background: var(--hk-black); color: #fff; }
+.admin-side .list-group-item:hover:not(.active) { background: var(--hk-green-soft); }
+.stat-card { border: 1px solid var(--hk-border); border-radius: 14px; }
+.stat-card .stat-number { font-size: 2rem; font-weight: 700; line-height: 1; }
+.bar-track { background: #eee; border-radius: 8px; height: 10px; }
+.bar-fill { background: var(--hk-green); height: 10px; border-radius: 8px; }
+
+/* ---------- laravel/ui auth pages ---------- */
+.card-header { background: var(--hk-black); color: #fff; font-weight: 600; }
+.card { border-radius: 12px; }
+.card .btn-primary { background: var(--hk-green); border-color: var(--hk-green); }
+.card .btn-primary:hover { background: var(--hk-green-dark); border-color: var(--hk-green-dark); }
+.card .btn-link { color: var(--hk-green); }
+
+/* ---------- footer ---------- */
+.hk-footer { background: var(--hk-black); color: #bdbdbd; }
+.hk-footer a { color: #e0e0e0; text-decoration: none; }
+.hk-footer a:hover { color: #66bb6a; }
+
+@media (max-width: 767px) {
+  .hero .carousel-item { height: 300px; }
+  .hero-slide .hero-icon { display: none; }
+}
