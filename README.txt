@@ -239,4 +239,4 @@ Open http://127.0.0.1:8000 in your browser.
 - Bootstrap. (2026). Bootstrap documentation. https://getbootstrap.com/docs
 - Department of Standards Malaysia. (2019). MS 1500:2019 Halal food: General requirements (Third revision).
 - Jabatan Kemajuan Islam Malaysia (JAKIM). Malaysia Halal Portal. https://www.halal.gov.my
-- BIIT 2305 Web Application Development class handouts, International Islamic University Malaysia.
+- BIIT 2305 Web Application Development assessment handouts, International Islamic University Malaysia.
