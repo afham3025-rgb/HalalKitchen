@@ -8,7 +8,7 @@ Kulliyyah of Information and Communication Technology (KICT), International Isla
 | Item | Details |
 |---|---|
 | Group name | GOAT |
-| Section | [Section] |
+| Section | 6 |
 | Project title | HalalKitchen: A Halal Recipe Sharing Web Application |
 
 | No. | Name | Matric No. | Main responsibility |
